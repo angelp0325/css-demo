@@ -1,0 +1,33 @@
+/* 
+If you uncomment this, and u move the link tags in the index.html
+
+h1 {
+  color: green !important;
+}
+
+h1 {
+  color: red;
+} */
+* {
+  margin: 0px;
+}
+.content-container {
+  border: 5px solid green;
+  border-left: 10px solid green;
+  border-right: 10px solid green;
+  /* padding: 40px; this style sets 40px on ALL sides */
+  /* padding: 20px 40px; this style sets the top and bottom margin to 20px, and the left and right to 40px */
+  padding: 10px 20px 30px 40px; /*10px top, 20px right, 30px bottom, and 40px left. CLOCKWISE  */
+  margin-bottom: 10px;
+}
+.marketing-text {
+  color: orange !important;
+  font-size: 30px;
+}
+.big-text {
+  font-size: 70px;
+  color: black;
+}
+#special {
+  color: red;
+}
